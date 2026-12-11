@@ -1,0 +1,11 @@
+Node_Asal;Node_Tujuan;Moda;Jarak_KM;Waktu_Normal_Menit;Waktu_Darurat_Menit;Faktor_Gelombang_Tenang;Faktor_Gelombang_Sedang;Faktor_Gelombang_Tinggi;Sumber_Data
+Puskesmas Kabaena Timur;Pelabuhan Dongkala;Darat;0,052083333;3;3;01.00;01.00;01.00;Google Maps Directions
+Puskesmas Kabaena Tengah;Pelabuhan Dongkala;Darat;22.07;46;46;01.00;01.00;01.00;Google Maps Directions
+Puskesmas Kabaena Barat;Pelabuhan Sikeli;Darat;03.06;7;7;01.00;01.00;01.00;Google Maps Directions
+Puskesmas Kabaena Selatan;Pelabuhan Sikeli;Darat;12.02;26;26;01.00;01.00;01.00;Google Maps Directions
+Pelabuhan Kasipute;RSUD Kab. Bombana;Darat;10.04;18;18;01.00;01.00;01.00;Google Maps Directions
+Pelabuhan Bambaea;RSUD Kab. Bombana;Darat;53.09.00;72;72;01.00;01.00;01.00;Google Maps Directions
+Pelabuhan Dongkala;Pelabuhan Kasipute;Laut;62.07.00;188;84;01.00;01.04;02.05;Estimasi Geografis Laut & BMKG Maritim
+Pelabuhan Sikeli;Pelabuhan Kasipute;Laut;70.09.00;213;95;01.00;01.04;02.05;Estimasi Geografis Laut & BMKG Maritim
+Pelabuhan Dongkala;Pelabuhan Bambaea;Laut;64.08.00;194;86;01.00;01.04;02.05;Estimasi Geografis Laut & BMKG Maritim
+Pelabuhan Sikeli;Pelabuhan Bambaea;Laut;52.09.00;159;71;01.00;01.04;02.05;Estimasi Geografis Laut & BMKG Maritim
